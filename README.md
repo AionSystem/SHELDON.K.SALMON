@@ -1,64 +1,159 @@
-# Sheldon K. Salmon
-**Adversarial Document Red-Teamer · Structural Integrity Analyst**
+Sheldon K. Salmon
 
-I map the structural failure nodes in your documents before your counterparties exploit them.
+Risk & Failure Reliability Systems Architect
 
-**AI Governance. Enterprise Contracts. Sovereign Frameworks. Policies. Filings.** If it governs risk, I red-team it.
+I work on the architecture, analysis, and development of systems designed to expose structural weaknesses, account for failure, and maintain reliability under complex and adversarial conditions.
 
-Complex documents have failure modes their authors didn't see. Rigorous authors miss things too. Nobody reads their own document as an adversary.
+My work examines how systems actually behave beyond their intended design: what they depend on, which assumptions they cannot sustain, where individual weaknesses become systemic failures, and how those weaknesses can be addressed at their source.
 
-I do.
+My interests span systems architecture, reliability engineering, adversarial analysis, recursive risk discovery, AI systems, governance frameworks, and complex system design.
 
----
-
-## 🔹 About
-
-I didn't set out to become a specialist in one field — the interests stayed broad, and the through-line turned out to be a single reusable operation instead: find where a system fails, recurse past where most analysis stops, and ground every finding in real precedent rather than instinct. I call the resulting identity **Advocatus Diaboli**, after the historical "Devil's Advocate" office in the Catholic Church's canonization process, whose entire job was to argue against a candidate's case regardless of who they were. Same structure, generalized — the target changes (AI governance texts, contracts, an engineering thought-exercise, a UN treaty); the operation doesn't.
-
-I think in a persistent, spatial way rather than in prose or equations, working inside a self-built internal space I call Loci World — built on the classical method of loci, a technique shown to reshape memory-athletes' brain-network connectivity under training (Dresler et al., 2017), repurposed here for active risk-decomposition rather than memorization. On the standard psychometric measure of imagery vividness, I scored 78/80 (~95th percentile, hyperphantasia range; Zeman et al., 2020) — a self-report data point about how the thinking happens, not a claim about why the method works.
-
-I work alone, with AI as my primary thinking partner and standing adversarial reviewer, instructed never to soften a finding. Turned on my own prior published work, the same method caught a real inconsistency in an EU AI Act report I'd already put out — catching your own errors first is the job, not a liability to hide.
-
-Full methodology, citations, and worked case studies: **"Risk in the Risk in the Risk: Recursive Risk Discovery as a Polymath's Converted Function"** (2026) — DOI: [10.5281/zenodo.22665348](https://doi.org/10.5281/zenodo.22665348)
+I am less interested in whether a system appears sound under expected conditions than in understanding what happens when those conditions stop holding.
 
 ---
 
-## 🔹 The Deliverable
+About
 
-You do not get a proofread. You get a comprehensive **Findings Register** — severity ratings (S1–Catastrophic to S4–Negligible), exact clause citations, and, on full audit tiers, ready-to-insert resolution language to close the gaps.
+I did not set out to specialize in one field. My interests remained broad, but a consistent operation emerged across the different subjects I investigated:
 
-## 🔹 The Method
+Find where a system can fail. Determine why. Continue until the underlying weakness is exposed.
 
-The core operation is a recursive extension of the premortem technique (Klein, 2007): instead of stopping after one pass of "imagine this failed, why?", it recurses past that point. Identify the single node whose failure breaks the whole system — a single point of failure, ranked the way Failure Modes and Effects Analysis ranks components. Decompose that node against documented failure history, not hypothesized failure. Keep recursing past the "obvious" stopping point, down to something irreducible — an undefined term, a missing enforcement clause, a fastener alloy. The output is a proposed mitigation or monitoring design, not a warning.
+I call the philosophy behind this approach Advocatus Diaboli, drawing from the historical office of the Devil's Advocate in the Catholic Church's canonization process. Its purpose was to challenge a case rather than accept its presentation at face value.
 
-It's also why an outside reviewer without a stake in an organization's existing account can catch what its own team normalized past — the position Feynman held on the Challenger commission (Vaughan, 1996; Feynman, 1986).
+I apply that principle beyond any single discipline. The subject may be an international treaty, an AI governance framework, an enterprise contract, an engineering concept, or a system architecture. The domain changes; the analytical operation remains consistent.
 
-The operational version of this is the AION pipeline — a multi-domain diagnostic engine that runs adversarial simulations and 12-domain topological mapping at scale. The instrument generates the telemetry; I provide the judgment, the certification, and the accountability.
+My work is built around the belief that failure should not be treated as an afterthought. It is a condition that must be accounted for during the design, evaluation, and development of a system.
 
-## 🔹 Proof of Instrument — Published Pre-Mortems
+How I Think
 
-To calibrate the pipeline against real-world targets, I run independent structural pre-mortems on high-stakes public documents. Unsolicited. Uncompensated. Published.
+I work with a persistent, spatial approach to reasoning rather than relying exclusively on linear prose or equations.
 
-- **UN Deep-Sea Mining Code (ISBA/29/LTC/8):** 52 structural failure nodes, including four critical gaps that left the primary environmental protection obligation unenforceable from day one. DOI: [10.5281/zenodo.21326719](https://doi.org/10.5281/zenodo.21326719)
-- **EU AI Act (Arts. 51–56):** 18 failure nodes — regulated cognitive infrastructure using toaster-safety mechanics.
-- **Hippocratic Oath & Declaration of Geneva:** 21 failure nodes — "do no harm" is undefined and unenforceable.
+One part of this approach is a self-developed internal framework I call Loci World, drawing on the classical method of loci and adapting its spatial principles for active reasoning, information organization, and risk decomposition.
 
-If a 400-page international treaty has structural gaps, your 40-page enterprise SLA has them too.
+I use spatial representations to examine relationships between components, dependencies, assumptions, and failure pathways. The objective is to make complex structures easier to inspect, challenge, and reason about.
 
-## 🔹 Engagement Boundaries
+My interest in this method is supported by research into spatial memory and mental imagery, including Dresler et al. (2017) and Zeman et al. (2020). My own reported imagery-vividness score is a personal observation, not evidence that the method itself produces a particular result.
 
-- **Asynchronous model.** No Zoom calls, no pitch decks. A structured written intake and scoping process — the document is the only thing in the room.
-- **Engagement floor:** $1,500 (Scout Pass). Enterprise audits (Anvil, Gauntlet, Leviathan) scale to $35,000.
-- **Confidentiality:** NDAs are fine. I'll sign yours — and I'll red-team it too. A weak NDA protects no one.
+Intellectual Independence
 
-Service tiers, methodology, and engagement rules are on the site. If you have a document and the authority to engage, enter.
+I work independently and use AI as a thinking partner and adversarial reviewer. It is expected to challenge my reasoning, expose inconsistencies, and identify weaknesses rather than simply reinforce conclusions.
+
+That scrutiny applies to my own work as much as it applies to external systems.
+
+For example, applying the same analytical method to my previously published EU AI Act research exposed an inconsistency in my own analysis. Finding and correcting an error is part of maintaining the integrity of the work.
 
 ---
 
-**Website:** [aionsystem.github.io](https://aionsystem.github.io)
-**ORCID:** [0009-0005-8057-5115](https://orcid.org/0009-0005-8057-5115)
-**Contact:** aionsystem@outlook.com
-**LinkedIn:** [sheldon-k-salmon](https://www.linkedin.com/in/sheldon-k-salmon-b0901b378/)
-**Writing:** [Medium](https://medium.com/@sheldonksalmon)
-**Video:** [YouTube](https://www.youtube.com/@SheldonKSalmon)
-**GitHub:** [github.com/AionSystem](https://github.com/AionSystem)
+Systems Architecture & Research
+
+My work is not confined to reviewing existing documents. I am interested in the architecture and development of systems capable of representing, examining, testing, and improving complex structures.
+
+Areas of work include:
+
+- Reliability Architecture: Understanding system dependencies, structural integrity, failure conditions, and resilience.
+- Adversarial Systems Analysis: Examining systems from the perspective of hostile conditions, conflicting incentives, and unintended consequences.
+- Recursive Risk Discovery: Extending risk analysis beyond initial findings to uncover deeper dependencies and underlying failure mechanisms.
+- AI Systems Architecture: Exploring reasoning structures, validation methods, system behaviour, and the reliability of AI-driven processes.
+- Governance & Regulatory Architecture: Examining how rules, obligations, enforcement mechanisms, and technical requirements interact.
+- Complex System Design: Investigating how individual components, interfaces, and dependencies behave as part of larger systems.
+
+The objective is not simply to identify weaknesses. It is to understand their origins and develop architectures that account for them.
+
+---
+
+The AION Pipeline
+
+The AION pipeline is an evolving multi-domain diagnostic system developed to support structural analysis, adversarial testing, and complex risk discovery.
+
+Its intended role extends beyond conventional document review. It is designed to examine relationships between system components, map structural dependencies, identify failure pathways, and support deeper investigation across multiple domains.
+
+The architecture includes adversarial simulation and 12-domain topological mapping.
+
+The distinction between the instrument and the analyst matters: computational systems can generate observations, map relationships, and expose potential failure conditions. Interpretation, validation, and accountability remain essential parts of the process.
+
+AION is part of a broader effort to develop original systems for examining complex structures and improving the reliability of their operation.
+
+---
+
+Recursive Risk Discovery
+
+My analytical methodology is documented in:
+
+Risk in the Risk in the Risk: Recursive Risk Discovery as a Polymath's Converted Function (2026)
+
+DOI: "10.5281/zenodo.22665348" (https://doi.org/10.5281/zenodo.22665348)
+
+The methodology extends the premortem approach by repeatedly decomposing identified failure conditions rather than stopping at the first plausible explanation.
+
+A failure node is examined against documented precedent, system dependencies, and the conditions that allow it to propagate. Analysis continues beyond the obvious explanation toward the underlying weakness.
+
+The objective is to move from identifying a risk to understanding the structural conditions that produce it, and ultimately toward a proposed mitigation or monitoring design.
+
+---
+
+Selected Research & Structural Pre-Mortems
+
+My published work applies this approach to systems and documents across different domains.
+
+UN Deep-Sea Mining Code — ISBA/29/LTC/8
+
+A structural examination identifying 52 failure nodes, including critical weaknesses affecting the enforceability of environmental protection obligations.
+
+"DOI: 10.5281/zenodo.21326719" (https://doi.org/10.5281/zenodo.21326719)
+
+EU AI Act — Articles 51–56
+
+An examination of the governance and oversight architecture for general-purpose AI models with systemic risk, identifying 18 structural failure nodes.
+
+"DOI: 10.5281/zenodo.22135551" (https://doi.org/10.5281/zenodo.22135551)
+
+Hippocratic Oath & Declaration of Geneva
+
+A structural analysis identifying 21 weaknesses concerning the interpretation, definition, and enforceability of professional obligations.
+
+"DOI: 10.5281/zenodo.22267142" (https://doi.org/10.5281/zenodo.22267142)
+
+These projects represent a small selection of a wider body of research and technical work.
+
+---
+
+Research Philosophy
+
+I do not treat a system's stated purpose as evidence that its architecture can fulfil that purpose.
+
+Intentions, specifications, policies, and formal obligations describe what a system is supposed to do. They do not necessarily establish what it will do under pressure, conflicting conditions, or failure.
+
+That distinction is central to my work.
+
+A system must be examined through its dependencies, operating conditions, constraints, interfaces, and failure behaviour. Its assumptions must be challenged, not merely repeated. Its weaknesses must be traced to their underlying causes.
+
+The same standard applies to my own designs and conclusions.
+
+Understand the system. Challenge its assumptions. Account for its failures.
+
+---
+
+Background
+
+My professional and personal experience includes work and study across several distinct environments, including corrections, patient care, and Army National Guard logistics.
+
+These experiences contributed to my interest in operational systems, procedural reliability, human factors, accountability, and the consequences of decisions made within complex environments.
+
+I continue to pursue research and independent development across multiple technical and analytical disciplines.
+
+---
+
+Research & Professional Profiles
+
+- Website: "aionsystem.github.io" (https://aionsystem.github.io)
+- ORCID: "0009-0005-8057-5115" (https://orcid.org/0009-0005-8057-5115)
+- Research: "Zenodo — Published Work" (https://zenodo.org/)
+- Writing: "Medium" (https://medium.com/@sheldonksalmon)
+- Video: "YouTube" (https://www.youtube.com/@SheldonKSalmon)
+- LinkedIn: "Sheldon K. Salmon" (https://www.linkedin.com/in/sheldon-k-salmon-b0901b378/)
+- GitHub: "AionSystem" (https://github.com/AionSystem)
+- Contact: aionsystem@outlook.com
+
+---
+
+This repository documents my work, research, methodologies, and ongoing development. It is an evolving record rather than a catalogue of services.
